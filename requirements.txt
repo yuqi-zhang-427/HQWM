@@ -1,0 +1,7 @@
+torch>=2.2
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+qiskit>=1.2
+# Optional: required only for live IBM Quantum hardware replay (--mode live)
+# qiskit-ibm-runtime>=0.28
